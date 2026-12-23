@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Pixel</title>
+<meta name="claude:search" content="Website for Nova Pixel, a visual content studio offering AI product photography and ads. Visitors browse concept work, sharpen a pixelated image in the hero, and compose a project request. Arabic and English, navy, lilac and turquoise.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;800&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#171A35;--purple:#76558F;--lilac:#A98BC5;--lav:#D8C8EA;--turq:#38D5D0;--cloud:#F7F5FA}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Alexandria,system-ui,sans-serif;font-weight:300;background:var(--navy);color:var(--cloud);line-height:1.8}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--turq);outline-offset:3px}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{line-height:1.35;font-weight:800}
+h2{font-size:clamp(1.7rem,4.5vw,2.8rem);margin-bottom:14px}
+.btn{display:inline-block;background:var(--turq);color:var(--navy);font-weight:600;padding:12px 26px;border-radius:4px}
+.alt{background:none;color:inherit;border:1px solid var(--lilac)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--navy);border-bottom:1px solid #ffffff14}
+header .w{display:flex;align-items:center;gap:22px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;margin-inline-end:auto;font:400 1.15rem Quicksand,sans-serif;letter-spacing:.18em;direction:ltr}
+.logo b{font-weight:600;color:var(--turq)}
+nav{display:flex;gap:22px;font-size:.9rem}
+@media(max-width:640px){nav{display:none}}
+</style>
+<header><div class="w">
+<a class="logo" href="#top" aria-label="Nova Pixel">
+<svg width="40" height="36" viewBox="0 0 62 54" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M5 36V14M5 23c0-14 24-14 24 0v27"/><circle cx="40" cy="25" r="12"/><path d="M55 1l5 5-5 5-5-5z" fill="#38D5D0" stroke="none"/></svg>
+<span>nova <b>pixel</b></span></a>
+<nav><a href="#work">Work</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#start">Start a project</a></nav>
+</div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 80px}
+.hero h1{font-size:clamp(2.3rem,6.4vw,4.4rem);margin-bottom:18px}
+.hero p{color:var(--lav);max-width:44ch;margin-bottom:30px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.stage canvas{width:100%;aspect-ratio:4/5;border-radius:6px;background:#0d1024;display:block}
+.stage label{display:flex;justify-content:space-between;font-size:.85rem;color:var(--lav);margin-top:14px}
+.stage input{width:100%;accent-color:var(--turq);height:30px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:32px 0 56px;gap:34px}}
+</style>
+<main id="top">
+<section class="w hero">
+<div>
+<h1>An everyday product, an image people remember.</h1>
+<p>Nova Pixel is a visual content studio. We turn everyday product shots into striking photography and ads using AI.</p>
+<div class="acts"><a class="btn" href="#start">Start your project</a><a class="btn alt" href="#work">See the work</a></div>
+</div>
+<div class="stage">
+<canvas id="cv" width="800" height="1000" role="img" aria-label="Perfume advert"></canvas>
+<label for="res"><span>Drag to sharpen the image</span></label>
+<input id="res" type="range" min="0" max="100" value="10">
+</div>
+</section>
+
+<style>
+.work{background:var(--cloud);color:var(--navy);padding:76px 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 30px}
+.filters button{padding:5px 16px;border:1px solid var(--lilac);border-radius:4px;font-size:.85rem}
+.filters button[aria-pressed=true]{background:var(--navy);color:var(--cloud);border-color:var(--navy)}
+.grid{columns:3;column-gap:16px}
+.grid figure{break-inside:avoid;margin-bottom:22px}
+.grid button{display:block;width:100%;padding:0;cursor:zoom-in}
+.grid img{width:100%;border-radius:4px}
+figcaption{display:flex;justify-content:space-between;font-size:.85rem;padding-top:8px}
+figcaption span{color:var(--purple)}
+@media(max-width:860px){.grid{columns:2;column-gap:10px}figcaption{flex-direction:column;line-height:1.6}}
+dialog{margin:auto;border:0;background:none;max-width:94vw;max-height:94vh}
+dialog img{max-height:88vh;margin:auto}
+dialog::backdrop{background:#0b0d1ef2}
+dialog button{display:block;margin:8px auto 0;color:var(--cloud)}
+</style>
+<section class="work" id="work"><div class="w">
+<h2>Selected work</h2>
+<p>Concept campaigns made to show our style across different products.</p>
+<div class="filters" role="group">
+<button data-f="all" aria-pressed="true">All</button>
+<button data-f="beauty" aria-pressed="false">Beauty</button>
+<button data-f="food" aria-pressed="false">Food &amp; drink</button>
+<button data-f="style" aria-pressed="false">Accessories</button>
+</div>
+<div class="grid" id="grid"></div>
+</div></section>
+<dialog id="dlg"><img alt=""><form method="dialog"><button>Close</button></form></dialog>
+
+<style>
+.serv{padding:80px 0}
+.row{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;padding:26px 0;border-top:1px solid #ffffff22}
+.row h3{font-size:1.35rem;color:var(--turq);font-weight:600}
+.row p{color:var(--lav)}
+.steps{background:var(--lav);color:var(--navy);padding:72px 0}
+.steps ol{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;margin-top:28px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--purple);padding-top:14px}
+.steps li::before{content:counter(s);display:block;font:600 2.6rem Quicksand;color:var(--purple)}
+.steps h3{font-size:1.15rem;font-weight:600}
+@media(max-width:700px){.row,.steps ol{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="serv w" id="services">
+<h2>What we make</h2>
+<div class="row"><h3>Product photography</h3><p>Clean, studio-quality images of your product for your store, menu or catalogue, with lighting and backgrounds that match your brand.</p></div>
+<div class="row"><h3>AI advertising visuals</h3><p>Campaign designs where splashes, motion and scenery build a story around the product, ready for posts and stories.</p></div>
+<div class="row"><h3>Social media content</h3><p>A consistent set of visuals so your page looks like one brand.</p></div>
+</section>
+<style>
+.packs{padding:0 0 80px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.pg article{display:flex;flex-direction:column;gap:14px;border:1px solid #ffffff2b;border-radius:6px;padding:26px}
+.pg article.mid{background:var(--cloud);color:var(--navy);border-color:var(--cloud)}
+.pg h3{font:600 1.7rem Quicksand,sans-serif;direction:ltr;text-align:start}
+.pg ul{list-style:none;flex:1}
+.pg li{padding:8px 0;border-top:1px solid #a98bc555;font-size:.9rem}
+.pg strong{font-weight:600}
+@media(max-width:800px){.pg{grid-template-columns:1fr}}
+</style>
+<section class="packs w" id="packages">
+<h2>Packages</h2>
+<p>Pick the size that fits your project. We can adjust any package.</p>
+<div class="pg">
+<article class=""><h3>Spark</h3><p>For a first try or a single product</p><ul><li>5 ad designs</li><li>1 revision round</li></ul><strong>35 JOD</strong><button type="button" class="btn" data-pk="Spark">Choose Spark</button></article><article class="mid"><h3>Glow</h3><p>For a page that needs monthly content</p><ul><li>5 designs</li><li>2 Reels</li><li>2 revision rounds</li></ul><strong>80 JOD / month</strong><button type="button" class="btn" data-pk="Glow">Choose Glow</button></article><article class=""><h3>Nova</h3><p>For a product launch or full campaign</p><ul><li>Visual identity</li><li>Ad designs</li><li>Video ads</li><li>3 revision rounds</li></ul><strong>From 200 JOD</strong><button type="button" class="btn" data-pk="Nova">Choose Nova</button></article>
+</div></section>
+<section class="steps"><div class="w">
+<h2>How it works</h2>
+<ol>
+<li><h3>Send your product</h3><p>A clear phone photo is enough to begin.</p></li>
+<li><h3>We agree on a direction</h3><p>Colors, mood and where the images will appear.</p></li>
+<li><h3>Review and receive</h3><p>You give notes, we refine, then deliver final files.</p></li>
+</ol></div></section>
+
+<style>
+.start{padding:80px 0}
+.form{display:grid;gap:14px;max-width:560px;margin-top:24px}
+.form label{display:grid;gap:4px;font-size:.9rem;color:var(--lav)}
+.form input,.form select,.form textarea{font:inherit;padding:11px 14px;border-radius:4px;border:1px solid #ffffff2b;background:#ffffff0d;color:var(--cloud);width:100%}
+.form option{color:var(--navy)}
+#out{white-space:pre-wrap;background:#ffffff0d;border-inline-start:3px solid var(--turq);padding:14px;font-size:.9rem}
+footer{border-top:1px solid #ffffff14;padding:28px 0;font-size:.85rem;color:var(--lilac)}
+</style>
+<section class="start w" id="start">
+<h2>Tell us about your product</h2>
+<p>Fill this in, then copy your message and send it to us.</p>
+<form class="form" id="f">
+<label><span>Your name</span><input id="n" autocomplete="name"></label>
+<label><span>Your product</span><input id="p" required></label>
+<label><span>What do you need?</span><select id="s"><option>Product photography</option><option>AI ads</option><option>Social media content</option></select></label>
+<label><span>Package</span><select id="k"><option value="">Not sure yet</option><option>Spark</option><option>Glow</option><option>Nova</option></select></label>
+<label><span>Details</span><textarea id="d" rows="3"></textarea></label>
+<button class="btn">Copy message</button>
+<div id="out" role="status" hidden></div>
+</form>
+</section>
+</main>
+<footer><div class="w" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px"><span>© 2026 Nova Pixel</span><span>WhatsApp: coming soon</span><a href="https://www.instagram.com/by.novapixel" target="_blank" rel="noopener">Instagram: @by.novapixel</a></div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const items=[['perfume','Lumière','Perfume','beauty'],['coffee','Nocturne','Specialty coffee','food'],['serum','Pureskin','Face serum','beauty'],['watch','Velora','Watch','style'],['cacao','Cacao Noir','Chocolate','food'],['cream','Pureskin','Hydrating cream','beauty'],['lumiere','Lumière','Skin serum','beauty']];
+$('#grid').innerHTML=items.map(([f,n,e,c])=>`<figure data-c="${c}"><button aria-label="${n}"><img src="img/${f}.jpg" alt="${n}" loading="lazy"></button><figcaption><b>${n}</b><span>${e}</span></figcaption></figure>`).join('');
+$('#grid').onclick=e=>{const i=e.target.closest('button')?.querySelector('img');if(i){$('#dlg img').src=i.src;$('#dlg img').alt=i.alt;$('#dlg').showModal()}};
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('figure').forEach(g=>g.hidden=b.dataset.f!=='all'&&g.dataset.c!==b.dataset.f)});
+const cv=$('#cv'),x=cv.getContext('2d'),im=new Image(),sm=document.createElement('canvas'),r=$('#res');
+function draw(){if(!im.naturalWidth)return;const v=r.value/100,w=Math.round(16+Math.pow(v,3)*784),h=Math.round(w*1.25);sm.width=w;sm.height=h;sm.getContext('2d').drawImage(im,0,0,w,h);x.imageSmoothingEnabled=v>.99;x.drawImage(sm,0,0,800,1000)}
+let auto;r.oninput=()=>{cancelAnimationFrame(auto);draw()};
+im.onload=()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches){r.value=100;return draw()}const t0=performance.now();(function step(t){const k=Math.min(1,Math.max(0,(t-t0)/2200));r.value=10+90*k;draw();if(k<1)auto=requestAnimationFrame(step)})(t0)};
+im.src='img/perfume.jpg';
+$('#f').onsubmit=async e=>{e.preventDefault();const v=i=>$(i).value.trim(),s=$('#s').value;
+const m=`Hi Nova Pixel,\nName: ${v('#n')}\nProduct: ${v('#p')}\nI need: ${s}\nPackage: ${$('#k').value||'Not sure yet'}\n${v('#d')}`;
+let ok=true;try{await navigator.clipboard.writeText(m)}catch{ok=false}
+$('#out').hidden=false;$('#out').textContent=(ok?'Copied.':'Select and copy this:')+'\n\n'+m};
+document.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>{$('#k').value=b.dataset.pk;$('#start').scrollIntoView();save()});
+const ids=['#n','#p','#s','#k','#d'],hot=window.claude?.hot,state=()=>ids.map(i=>i==='#s'?$(i).selectedIndex:$(i).value),save=()=>hot?.snapshot?.(state);
+$('#f').addEventListener('input',save);
+hot?.ready?.(d=>Array.isArray(d)&&d.forEach((v,i)=>$(ids[i])[i===2?'selectedIndex':'value']=v));
+</script>
+</body></html>
